@@ -1,0 +1,98 @@
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign Up</title>
+    <link rel="stylesheet" href="./assets/css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <div class="su-main">
+        <div class="main-img">
+            <img src="./assets/img/R 2.png" alt="">
+        </div>
+        <div class="main-form-container">
+            <h1 class="signup-heading">Sign Up</h1>
+            <form>
+                <div class="input-main">
+                    <div class="input-items">
+                        <label for="firstName" class="form-label">
+                            <img src="assets/icons/icon-park-solid_edit-name.svg" alt="User icon" class="label-icon">
+                        </label>
+                        <input type="text" id="firstName" name="firstName" placeholder="Enter First Name">
+                    </div>
+                    <small id="fname-error" class="error-inputs">First name must be at least 2 characters.</small>
+                </div>
+
+                <div class="input-main">
+                    <div class="input-items">
+                        <label for="lastName" class="form-label">
+                            <img src="assets/icons/icon-park-outline_edit-name.svg" alt="User icon" class="label-icon">
+                        </label>
+                        <input type="text" id="lastName" name="lastName" placeholder="Enter Last Name">
+                    </div>
+                    <small id="lname-error" class="error-inputs">Last name must be at least 2 characters.</small>
+                </div>
+
+                <div class="input-main">
+                    <div class="input-items">
+                        <label for="username" class="form-label">
+                            <img src="assets/icons/mdi_user.svg" alt="User icon" class="label-icon">
+                        </label>
+                        <input type="text" id="username" name="username" placeholder="Enter Username">
+                    </div>
+                    <small id="username-error" class="error-inputs">Username cannot exceed 20 characters.</small>
+                </div>
+
+                <div class="input-main">
+                    <div class="input-items">
+                        <label for="email" class="form-label">
+                            <img src="assets/icons/ic_baseline-email.svg" alt="User icon" class="label-icon">
+                        </label>
+                        <input type="text" id="email" name="email" placeholder="Enter Email">
+                    </div>
+                    <small id="email-error" class="error-inputs">Incorrect Email</small>
+                </div>
+
+                <div class="input-main">
+                    <div class="input-items">
+                        <label for="password" class="form-label">
+                            <img src="assets/icons/mdi_password.svg" alt="User icon" class="label-icon">
+                        </label>
+                        <input type="text" id="password" name="password" placeholder="Enter Password">
+                    </div>
+                    <small id="password-error" class="error-inputs">Incorrect Password</small>
+                </div>
+
+                <div class="input-main">
+                    <div class="input-items">
+                        <label for="confirmPwd" class="form-label">
+                            <img src="assets/icons/mdi_password-outline.svg" alt="User icon" class="label-icon">
+                        </label>
+                        <input type="text" id="confirmPwd" name="confirmPwd" placeholder="Confirm Password">
+                    </div>
+                    <small id="confirmPwd-error" class="error-inputs">Incorrect Password</small>
+                </div>
+
+
+                <div class="input-check-item">
+                    <input type="checkbox" id="subscribe" name="newsletter" value="yes">
+                    <label for="subscribe">I agree to all terms</label>
+                </div>
+
+                <button type="submit" class="su-form-btn">Register</button>
+            </form>
+
+            <p class="bottom-page-link">Already have an account? <a href="">Sign in</a></p>
+        </div>
+    </div>
+
+    <script src="./assets/js/script.js"></script>
+</body>
+
+</html>
